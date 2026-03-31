@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    80fb44b7-a856-40de-a0fe-e9cbcf8aa378: 92620637-8c79-4682-baae-af98023a478e/43493948fceae8f93e28bb64ebadc456/Data/black.jpg
+  Assets:
+    - !<FileTexture/80fb44b7-a856-40de-a0fe-e9cbcf8aa378>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 525
+        Height: 350
+  SourceHash: 43493948fceae8f93e28bb64ebadc456
+  FileHash: f192aba21e82f8e1bcd0eeebd27fb112
+  NativePackageItems:
+    []

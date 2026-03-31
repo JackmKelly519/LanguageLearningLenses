@@ -1,0 +1,35 @@
+// @input Component.Text textComponent
+
+var internetModule = require('LensStudio:InternetModule');
+var SERVER_URL = "http://YOUR_PC_IP:5000/transcription";
+var lastText = "";
+var isFetching = false;
+
+function fetchTranscription() {
+    if (isFetching) return;
+    isFetching = true;
+
+    internetModule.fetch(SERVER_URL, { method: "GET" })
+        .then(function(response) { return response.json(); })
+        .then(function(data) {
+            if (data.text && data.text !== lastText) {
+                lastText = data.text;
+                script.textComponent.text = data.text;
+            }
+            isFetching = false;
+        })
+        .catch(function(e) {
+            print("Fetch error: " + e);
+            isFetching = false;
+        });
+}
+
+var elapsed = 0;
+var updateEvent = script.createEvent("UpdateEvent");
+updateEvent.bind(function(eventData) {
+    elapsed += getDeltaTime();
+    if (elapsed >= 2.0) {
+        elapsed = 0;
+        fetchTranscription();
+    }
+});

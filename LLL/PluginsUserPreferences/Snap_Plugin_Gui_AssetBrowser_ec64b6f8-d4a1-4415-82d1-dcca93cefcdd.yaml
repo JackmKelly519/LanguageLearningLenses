@@ -1,0 +1,8 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 2
+    values:
+      - SpectaclesInteractionKit.lspkg/package.native
+      - SpectaclesUIKit.lspkg/package.native
+  options: 4

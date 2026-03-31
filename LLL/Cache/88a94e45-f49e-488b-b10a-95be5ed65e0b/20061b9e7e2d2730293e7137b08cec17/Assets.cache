@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d6ed1838-98bb-404c-ab25-bb1220032788: 88a94e45-f49e-488b-b10a-95be5ed65e0b/20061b9e7e2d2730293e7137b08cec17/Data/beige.png
+  Assets:
+    - !<FileTexture/d6ed1838-98bb-404c-ab25-bb1220032788>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 20061b9e7e2d2730293e7137b08cec17
+  FileHash: cef3327a7c123d301c21aaf47c3209ba
+  NativePackageItems:
+    []

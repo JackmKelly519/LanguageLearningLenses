@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    a4fee2db-e75f-496a-9460-004d04f0711e: f0a5335d-6c3c-4e66-a588-f368bc2987f1/83589e7894a020366f5af2e0fc7af75b/Data/Image.png
+  Assets:
+    - !<FileTexture/a4fee2db-e75f-496a-9460-004d04f0711e>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 240
+        Height: 240
+  SourceHash: 83589e7894a020366f5af2e0fc7af75b
+  FileHash: 4288d4f5da8aef19402655b0e3eb72d9
+  NativePackageItems:
+    []

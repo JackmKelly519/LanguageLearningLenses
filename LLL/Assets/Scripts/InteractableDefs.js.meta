@@ -1,0 +1,52 @@
+- !<AssetImportMetadata/e1c56e4a-f9f0-4d97-a7e6-f8f7eebb97ed>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d84e2dac-69fb-4f51-ace6-c232bb4e5e02
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d84e2dac-69fb-4f51-ace6-c232bb4e5e02
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> c297aca5-20c8-42ef-aae5-4b805c6693b4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/c297aca5-20c8-42ef-aae5-4b805c6693b4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 4912107e-8dc6-47ea-8fa8-684a34bf9050
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseTextComponent: false
+    definitionPanel: false
+    definitionText: false
+    highlightTextComponent: false
+    wordButtonPrefab: false
+    wordListPanel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseTextComponent: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      highlightTextComponent: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      wordListPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      definitionPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      definitionText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      wordButtonPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

@@ -1,0 +1,5 @@
+/.venv
+*.exe
+.env
+vocabulary.db
+config.js

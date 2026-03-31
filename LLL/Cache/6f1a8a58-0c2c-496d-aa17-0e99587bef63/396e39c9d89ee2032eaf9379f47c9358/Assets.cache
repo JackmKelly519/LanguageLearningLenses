@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    2458056c-508c-4231-ab93-b829414bf0a6: 6f1a8a58-0c2c-496d-aa17-0e99587bef63/396e39c9d89ee2032eaf9379f47c9358/Data/Head.mesh
+  Assets:
+    - !<FileMesh/2458056c-508c-4231-ab93-b829414bf0a6>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 686
+        Vertices: 410
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 24.154713, y: 28.539288, z: 19.822708}
+  SourceHash: 396e39c9d89ee2032eaf9379f47c9358
+  FileHash: 4d58f2922ceda4e6bc1b9406ea4b1487
+  NativePackageItems:
+    []
