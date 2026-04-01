@@ -8,7 +8,7 @@
 
 
 var internetModule = require('LensStudio:InternetModule');
-var BACKEND_URL = global.CONFIG.BACKEND_URL;
+var BACKEND_URL = global.CONFIG;
 
 var spawnedButtons = [];
 var currentWordData = {};
@@ -22,22 +22,22 @@ var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindo
 var MAX_VISIBLE_WORDS = 5;
 var SCROLL_WINDOW_HEIGHT = 27;
 
-function updateScrollDimensions(wordCount) {
-    var scrollWindow = script.scrollWindowObject.getComponent(ScrollWindow.getTypeName());
-    if (!scrollWindow) {
-        print("ScrollWindow not found");
-        return;
-    }
+// function updateScrollDimensions(wordCount) {
+//     var scrollWindow = script.scrollWindowObject.getComponent(ScrollWindow.getTypeName());
+//     if (!scrollWindow) {
+//         print("ScrollWindow not found");
+//         return;
+//     }
 
-    if (wordCount <= MAX_VISIBLE_WORDS) {
-        // No scrolling needed — match window size
-        scrollWindow.setScrollDimensions(new vec2(0, SCROLL_WINDOW_HEIGHT));
-    } else {
-        // Grow scroll area to fit all words
-        var totalHeight = wordCount * BUTTON_Y_SPACING;
-        scrollWindow.setScrollDimensions(new vec2(0, totalHeight));
-    }
-}
+//     if (wordCount <= MAX_VISIBLE_WORDS) {
+//         // No scrolling needed — match window size
+//         scrollWindow.setScrollDimensions(new vec2(0, SCROLL_WINDOW_HEIGHT));
+//     } else {
+//         // Grow scroll area to fit all words
+//         var totalHeight = wordCount * BUTTON_Y_SPACING;
+//         scrollWindow.setScrollDimensions(new vec2(0, totalHeight));
+//     }
+// }
 
 function clearButtons() {
     for (var i = 0; i < spawnedButtons.length; i++) {
@@ -104,7 +104,7 @@ function buildWordList(unknownWords) {
 
         })(unknownWords[i].word, unknownWords[i].data, i);
     }
-    updateScrollDimensions(unknownWords.length);
+    // updateScrollDimensions(unknownWords.length);
 }
 
 function showDefinition(word, data) {

@@ -4,7 +4,7 @@
 const asrModule = require('LensStudio:AsrModule');
 const internetModule = require('LensStudio:InternetModule');
 
-var BACKEND_URL = global.CONFIG.BACKEND_URL + "/analyze";
+var BACKEND_URL = global.CONFIG + "/analyze";
 
 // --- Sentence history ---
 var sentenceHistory = []; // max 3, each is { text, wordData, ordered }
@@ -62,7 +62,7 @@ function buildHighlightedLayer(fullText, wordData) {
         for (var i = 0; i < unknownInLine.length; i++) {
             var entry = unknownInLine[i];
             var charsNeeded = (entry.pos - currentPos) * 2;
-            for (var j = 0; j < charsNeeded - 1; j++) {
+            for (var j = 0; j < charsNeeded; j++) {
                 highlightLine += "\u2000";
             }
             highlightLine += entry.word;

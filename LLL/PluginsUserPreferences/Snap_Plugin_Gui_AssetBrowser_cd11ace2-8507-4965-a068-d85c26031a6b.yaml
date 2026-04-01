@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 573
+    size: 572
     values:
       - Echopark.hdr
       - Image.mat
@@ -447,7 +447,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Audio/SliderProgressionAudioTrack.wav
       - SpectaclesUIKit.lspkg/Audio/TriggerEndAudioTrack.wav
       - SpectaclesUIKit.lspkg/Audio/TriggerStartAudioTrack.wav
-      - SpectaclesUIKit.lspkg/Materials
       - SpectaclesUIKit.lspkg/Materials/ConfirmationSlider.mat
       - SpectaclesUIKit.lspkg/Materials/ConfirmationSlider.ss_graph
       - SpectaclesUIKit.lspkg/Materials/DefaultCapsule.mat

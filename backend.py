@@ -220,5 +220,5 @@ def segment_chinese(text, conn):
 
 if __name__ == "__main__":
     print("Backend running on port 5001")
-    app.run(host=os.getenv("GEMINI_API_KEY"), port=5001)
+    app.run(host=os.getenv("IP_ADDRESS"), port=5001)
 
