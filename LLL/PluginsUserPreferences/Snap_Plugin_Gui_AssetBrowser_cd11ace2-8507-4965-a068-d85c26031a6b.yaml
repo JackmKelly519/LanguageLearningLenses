@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 575
+    size: 573
     values:
       - Echopark.hdr
       - Image.mat
@@ -19,6 +19,7 @@ CollapsedEntities:
       - Scripts/PinchMenu.js
       - Scripts/Transcriber.js
       - Scripts/WordListManager.js
+      - Scripts/config.js
       - SpectaclesInteractionKit.lspkg
       - SpectaclesInteractionKit.lspkg/Assets
       - SpectaclesInteractionKit.lspkg/Assets/Audio
@@ -527,7 +528,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Example/Sphere/Visual/SphereVisual.ts
       - SpectaclesUIKit.lspkg/Scripts/ScrollBar.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes
-      - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Colors.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Gradients
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Gradients/GhostGradients.ts
@@ -536,7 +536,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Gradients/SecondaryGradients.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Gradients/SpecialGradients.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/SnapOS2.ts
-      - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Styles
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Styles/CapsuleButtonParameters.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Styles/RectangleButtonParameters.ts
       - SpectaclesUIKit.lspkg/Scripts/Themes/SnapOS-2.0/Styles/RoundButtonParameters.ts
@@ -554,7 +553,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Utility/SceneUtilities.ts
       - SpectaclesUIKit.lspkg/Scripts/Utility/UIKitAudioPlayer.ts
       - SpectaclesUIKit.lspkg/Scripts/Utility/UIKitUtilities.ts
-      - SpectaclesUIKit.lspkg/Scripts/Visuals
       - SpectaclesUIKit.lspkg/Scripts/Visuals/DropShadowVisual.ts
       - SpectaclesUIKit.lspkg/Scripts/Visuals/RoundedRectangle
       - SpectaclesUIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangle.ts

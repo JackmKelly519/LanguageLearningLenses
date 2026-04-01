@@ -1,21 +1,20 @@
 // @input SceneObject wordListPanel
+// @input SceneObject wordPanelButton
 
-var SIK = require('SpectaclesInteractionKit.lspkg/SIK').SIK;
-var handInputData = SIK.HandInputData;
-
-var panelVisible = false;
-
-function togglePanel() {
-    panelVisible = !panelVisible;
-    script.wordListPanel.enabled = panelVisible;
-    print("Panel visible: " + panelVisible);
-    if (panelVisible && global.rebuildWordList) {
-        global.rebuildWordList();
-    }
-}
+var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
 
 script.createEvent('OnStartEvent').bind(function() {
-    var leftHand = handInputData.getHand('left');
-    leftHand.onPinchDown.add(togglePanel);
-    print("Pinch menu initialized");
+    var buttonComponent = script.wordPanelButton.getComponentByIndex("", 0);
+    if (buttonComponent) {
+        buttonComponent.onTriggerUpEvent.add(function() {
+            print("WordPanelButton pinched");
+            script.wordListPanel.enabled = !script.wordListPanel.enabled;
+            if (script.wordListPanel.enabled && global.rebuildWordList) {
+                global.rebuildWordList();
+            }
+        });
+        print("WordPanelButton wired up");
+    } else {
+        print("Button component not found on WordPanelButton");
+    }
 });

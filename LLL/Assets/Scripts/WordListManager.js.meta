@@ -31,6 +31,7 @@
     definitionText: false
     knownButtonPrefab: false
     labelledButtonPrefab: false
+    scrollWindowObject: false
     wordListPanel: false
   ScriptTypesHidden:
     {}
@@ -47,6 +48,7 @@
       wordListPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       definitionPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       definitionText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      scrollWindowObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}
