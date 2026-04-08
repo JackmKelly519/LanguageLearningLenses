@@ -8,7 +8,7 @@
 
 
 var internetModule = require('LensStudio:InternetModule');
-var BACKEND_URL = global.CONFIG;
+var BACKEND_URL = ;
 
 var spawnedButtons = [];
 var currentWordData = {};
@@ -18,9 +18,31 @@ var BUTTON_Y_SPACING = 6;
 var LABELLED_X = -3;
 var KNOWN_X = 8;
 
-var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow').ScrollWindow;
-var MAX_VISIBLE_WORDS = 5;
-var SCROLL_WINDOW_HEIGHT = 27;
+var BASE_WIDTH = 12.5;
+var CHARS_PER_LINE = 20;   // approximate, tune this based on your font size
+var LINE_HEIGHT = 1.5;     // tune this based on your font size
+var MIN_HEIGHT = 7.5;
+var PADDING = 2.0;
+var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
+
+function updateDefinitionPanelSize(text) {
+    var frame = script.definitionPanel.getComponent(Frame.getTypeName());
+    if (!frame) return;
+
+    // Estimate number of lines
+    var lines = text.split("\n");
+    var totalLines = 0;
+    for (var i = 0; i < lines.length; i++) {
+        totalLines += Math.ceil(lines[i].length / CHARS_PER_LINE);
+    }
+
+    var estimatedHeight = Math.max(MIN_HEIGHT, totalLines * LINE_HEIGHT + PADDING);
+    frame.innerSize = new vec2(BASE_WIDTH, estimatedHeight);
+}
+
+// var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow').ScrollWindow;
+// var MAX_VISIBLE_WORDS = 5;
+// var SCROLL_WINDOW_HEIGHT = 27;
 
 // function updateScrollDimensions(wordCount) {
 //     var scrollWindow = script.scrollWindowObject.getComponent(ScrollWindow.getTypeName());
@@ -108,8 +130,10 @@ function buildWordList(unknownWords) {
 }
 
 function showDefinition(word, data) {
+    var text = word + "  " + data.pinyin + "\n" + data.definition;
+    script.definitionText.text = text;
+    updateDefinitionPanelSize(text);
     script.definitionPanel.enabled = true;
-    script.definitionText.text = word + "  " + data.pinyin + "\n" + data.definition;
 }
 
 function hideDefinition() {
@@ -150,9 +174,15 @@ function rebuildList() {
 
 global.updateWordList = function(wordData) {
     try {
-        for (var word in wordData) {
-            if (!wordData[word].known) {
-                currentWordData[word] = wordData[word];
+        // Rebuild currentWordData from scratch based on current sentence history
+        currentWordData = {};
+        var history = global.getSentenceHistory ? global.getSentenceHistory() : [];
+        for (var i = 0; i < history.length; i++) {
+            var wd = history[i].wordData;
+            for (var word in wd) {
+                if (!wd[word].known && !currentWordData[word]) {
+                    currentWordData[word] = wd[word];
+                }
             }
         }
         if (script.wordListPanel.enabled) {

@@ -4,7 +4,7 @@
 const asrModule = require('LensStudio:AsrModule');
 const internetModule = require('LensStudio:InternetModule');
 
-var BACKEND_URL = global.CONFIG + "/analyze";
+var BACKEND_URL = /analyze";
 
 // --- Sentence history ---
 var sentenceHistory = []; // max 3, each is { text, wordData, ordered }
@@ -160,6 +160,10 @@ function startSession() {
     options.onTranscriptionErrorEvent.add(onTranscriptionError);
     asrModule.startTranscribing(options);
 }
+
+global.getSentenceHistory = function() {
+    return sentenceHistory;
+};
 
 script.baseTextComponent.text = "Listening...";
 startSession();
