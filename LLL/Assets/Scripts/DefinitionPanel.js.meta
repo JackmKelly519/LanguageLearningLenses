@@ -26,11 +26,13 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
+    counterText: false
     definitionPanel: false
     definitionText: false
     leftButtonPrefab: false
     returnButtonPrefab: false
     rightButtonPrefab: false
+    scrollBar: false
     wordListPanel: false
   ScriptTypesHidden:
     {}
@@ -44,9 +46,11 @@
     - definitionPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       definitionText: !<reference.Text> 00000000-0000-0000-0000-000000000000
       wordListPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
-      returnButtonPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
-      leftButtonPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
-      rightButtonPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      returnButtonPrefab: !<reference.ObjectPrefab> b300ef9d-f889-4580-969a-987ebc5f30cb
+      leftButtonPrefab: !<reference.ObjectPrefab> 3151d8bf-464d-44de-9f23-1997ff579b8b
+      rightButtonPrefab: !<reference.ObjectPrefab> 94588e37-3bba-41ba-bd1a-7161cafab08d
+      counterText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      scrollBar: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}

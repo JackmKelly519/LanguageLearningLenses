@@ -2,14 +2,12 @@
 // @input Asset.ObjectPrefab knownButtonPrefab
 // @input SceneObject buttonContainer
 // @input SceneObject wordListPanel
-// @input Component.Text definitionText
 // @input SceneObject scrollWindowObject
 
 var internetModule = require('LensStudio:InternetModule');
 var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow').ScrollWindow;
-var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
 
-var BACKEND_URL = ;
+var BACKEND_URL = "http://10.49.45.65:5001";
 
 var spawnedButtons = [];
 var currentWordData = {};
@@ -21,19 +19,6 @@ var LABELLED_X = -3;
 var KNOWN_X = 8;
 var MAX_VISIBLE_WORDS = 4;
 
-
-// --- Definition panel ---
-
-function showDefinition(word, data) {
-    var text = word + "  " + data.pinyin + "\n" + data.definition;
-    script.definitionText.text = text;
-    script.definitionPanel.enabled = true;
-}
-
-function hideDefinition() {
-    script.definitionPanel.enabled = false;
-    script.definitionText.text = "";
-}
 
 // --- Scroll window ---
 
@@ -88,7 +73,9 @@ function buildWordList(unknownWords) {
             var rectangleButton = labelledObj.getComponentByIndex("", 0);
             if (rectangleButton) {
                 rectangleButton.onTriggerUpEvent.add(function() {
-                    showDefinition(word, data);
+                    if (global.showDefinition) {
+                        global.showDefinition(word, data);
+                    }
                 });
             }
             spawnedButtons.push(labelledObj);
@@ -167,6 +154,10 @@ global.updateWordList = function() {
 
 global.rebuildWordList = function() {
     rebuildList();
+};
+
+global.getCurrentWordData = function() {
+    return currentWordData;
 };
 
 if (global.showDefinition) {
