@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/7ed6ed0a-8e7c-4f38-ace5-bc8795747e89>
+  ImportedAssetIds:
+    Material: !<reference> b5562b98-2414-4937-b459-5d56a21be1d1
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> b5562b98-2414-4937-b459-5d56a21be1d1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

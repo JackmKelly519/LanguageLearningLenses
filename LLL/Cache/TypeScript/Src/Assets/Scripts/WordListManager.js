@@ -2,7 +2,6 @@
 // @input Asset.ObjectPrefab knownButtonPrefab
 // @input SceneObject buttonContainer
 // @input SceneObject wordListPanel
-// @input SceneObject definitionPanel
 // @input Component.Text definitionText
 // @input SceneObject scrollWindowObject
 
@@ -10,7 +9,7 @@ var internetModule = require('LensStudio:InternetModule');
 var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow').ScrollWindow;
 var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
 
-var BACKEND_URL = IP_ADDRESS;
+var BACKEND_URL = ;
 
 var spawnedButtons = [];
 var currentWordData = {};
@@ -22,31 +21,12 @@ var LABELLED_X = -3;
 var KNOWN_X = 8;
 var MAX_VISIBLE_WORDS = 4;
 
-// Definition panel sizing
-var BASE_WIDTH = 12.5;
-var CHARS_PER_LINE = 20;
-var LINE_HEIGHT = 1.5;
-var MIN_HEIGHT = 7.5;
-var PADDING = 2.0;
 
 // --- Definition panel ---
-
-function updateDefinitionPanelSize(text) {
-    var frame = script.definitionPanel.getComponent(Frame.getTypeName());
-    if (!frame) return;
-    var lines = text.split("\n");
-    var totalLines = 0;
-    for (var i = 0; i < lines.length; i++) {
-        totalLines += Math.ceil(lines[i].length / CHARS_PER_LINE);
-    }
-    var estimatedHeight = Math.max(MIN_HEIGHT, totalLines * LINE_HEIGHT + PADDING);
-    frame.innerSize = new vec2(BASE_WIDTH, estimatedHeight);
-}
 
 function showDefinition(word, data) {
     var text = word + "  " + data.pinyin + "\n" + data.definition;
     script.definitionText.text = text;
-    updateDefinitionPanelSize(text);
     script.definitionPanel.enabled = true;
 }
 
@@ -189,4 +169,6 @@ global.rebuildWordList = function() {
     rebuildList();
 };
 
-script.definitionPanel.enabled = false;
+if (global.showDefinition) {
+    global.showDefinition(word, data);
+}

@@ -6,7 +6,6 @@
     - !<own> 00000000-0000-0065-0000-000000000064
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> 85b241fa-d559-4dd9-961a-dfd439d61b28
-    - !<own> 2f16b396-404c-45c1-9f68-81f0e1232962
     - !<own> bbf4d795-d1e7-4b29-8064-8c50fa833a33
     - !<own> cbfd2271-c7b7-46fe-81e5-289e7c321071
     - !<own> 286e1bce-098f-4940-a322-c892defd1ced
@@ -874,14 +873,14 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 20.000000, y: 3.000000, z: -75.000000}
-    Rotation: {x: 0.000000, y: -5.000000, z: 0.000000}
+    Position: {x: 42.649868, y: 3.000000, z: 28.826874}
+    Rotation: {x: 0.000000, y: -10.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
     - !<own> effd1e14-52d2-4144-88b0-1a2696499e3c
   Components:
-    - !<own> ac439c29-da28-4301-b07e-7f9ffe747a3d
+    []
 - !<SceneObject/2fa6895d-6663-4624-9e74-6b038b982135>
   PrefabRemaps:
     []
@@ -1420,7 +1419,6 @@
   ScriptInputs:
     "":
       wordListPanel: !<reference.SceneObject> 85b241fa-d559-4dd9-961a-dfd439d61b28
-      definitionPanel: !<reference.SceneObject> 2f16b396-404c-45c1-9f68-81f0e1232962
   ScriptTypes:
     "":
       {}
@@ -2416,6 +2414,7 @@
   Children:
     - !<own> 7a61d608-1957-43f9-bb66-612dd20d5191
     - !<own> e376f742-5a86-489e-b5d0-9659b4066193
+    - !<own> 2f16b396-404c-45c1-9f68-81f0e1232962
   Components:
     - !<own> 3983873f-ebac-4965-9097-e70aaeaeac59
 - !<SceneObject/85b990fe-4a77-4e85-b87e-28981b812dd8>
@@ -2771,79 +2770,6 @@
     - !<own> 10568179-3897-4527-83b6-b6018cff9f28
   Components:
     []
-- !<ScriptComponent/ac439c29-da28-4301-b07e-7f9ffe747a3d>
-  PrefabRemaps:
-    []
-  Name: Frame
-  Enabled: true
-  ScriptAsset: !<reference> 3b46d829-f6db-432a-914c-3551904d3994
-  ScriptInputsDefault:
-    autoShowHide: true
-    _appearance: true
-    _padding: true
-    _allowScaling: true
-    allowNonUniformScaling: true
-    autoScaleContent: true
-    relativeZ: true
-    _onlyInteractOnBorder: true
-    allowTranslation: true
-    _cutOutCenter: true
-    useBillboarding: true
-    xOnTranslate: true
-    xAlways: true
-    xBufferDegrees: true
-    yOnTranslate: true
-    yAlways: true
-    yBufferDegrees: true
-    useSnapping: true
-    itemSnapping: true
-    worldSnapping: true
-    _showFollowButton: true
-    useFollowBehavior: true
-    _following: true
-    _showCloseButton: true
-    _enableInteractionPlane: true
-    _interactionPlaneOffset: true
-    _interactionPlanePadding: true
-    _targetingVisual: true
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      autoShowHide: false
-      _appearance: Large
-      _innerSize: !<Vec2> {x: 20.000000, y: 7.500000}
-      _padding: !<Vec2> {x: 0.000000, y: 0.000000}
-      _allowScaling: false
-      allowNonUniformScaling: false
-      autoScaleContent: true
-      relativeZ: true
-      _onlyInteractOnBorder: false
-      allowTranslation: true
-      _cutOutCenter: false
-      _minimumSize: !<Vec2> {x: 5.000000, y: 5.000000}
-      _maximumSize: !<Vec2> {x: 25.000000, y: 25.000000}
-      useBillboarding: true
-      xOnTranslate: true
-      xAlways: false
-      xBufferDegrees: !<float> 0.000000
-      yOnTranslate: true
-      yAlways: false
-      yBufferDegrees: !<float> 0.000000
-      useSnapping: false
-      itemSnapping: false
-      worldSnapping: false
-      _showFollowButton: false
-      useFollowBehavior: false
-      _following: false
-      _showCloseButton: true
-      _enableInteractionPlane: true
-      _interactionPlaneOffset: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
-      _interactionPlanePadding: !<Vec2> {x: 0.000000, y: 0.000000}
-      _targetingVisual: !<float> 1.000000
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/ad2f5d5a-a1ff-45dd-aa29-70b18e10dfa0>
   PrefabRemaps:
     []
@@ -3658,7 +3584,6 @@
       knownButtonPrefab: !<reference.ObjectPrefab> 387cd149-9666-4777-8404-ebec5de0c089
       buttonContainer: !<reference.SceneObject> 414ac47f-ca7e-4e0a-8d10-60998bfa7ce6
       wordListPanel: !<reference.SceneObject> 85b241fa-d559-4dd9-961a-dfd439d61b28
-      definitionPanel: !<reference.SceneObject> 2f16b396-404c-45c1-9f68-81f0e1232962
       definitionText: !<reference.Text> 23e878d9-7e52-4dee-86e1-39dad664380b
       scrollWindowObject: !<reference.SceneObject> 90d54d6a-b8f3-465b-a600-7d47352a10f0
   ScriptTypes:
@@ -3888,7 +3813,7 @@
   PrefabRemaps:
     []
   Name: Definition
-  Enabled: true
+  Enabled: false
   Layers: 1
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}

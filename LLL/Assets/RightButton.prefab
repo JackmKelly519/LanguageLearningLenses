@@ -1,0 +1,104 @@
+- !<ObjectPrefab/94588e37-3bba-41ba-bd1a-7161cafab08d>
+  PackagePath: ""
+  objects:
+    - !<own> 1dcd22e6-34c2-44f6-b1be-7ff24b322193
+  LazyLoading: false
+  RetainAssets: true
+- !<SceneObject/1dcd22e6-34c2-44f6-b1be-7ff24b322193>
+  PrefabRemaps:
+    - 1dcd22e6-34c2-44f6-b1be-7ff24b322193: 1dcd22e6-34c2-44f6-4e41-800db4cdde6c
+    - 2cd0dff4-901b-4569-bc60-34dad2345de7: 2cd0dff4-901b-4569-439f-cb252dcba218
+    - cad8193a-6684-499e-a643-2495dd9bfdce: cad8193a-6684-499e-59bc-db6a22640231
+    - ccd82d20-c51d-4d71-8002-44ae76eb2d3b: ccd82d20-c51d-4d71-7ffd-bb518914d2c4
+  Name: RightButton
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cad8193a-6684-499e-a643-2495dd9bfdce
+  Components:
+    - !<own> 2cd0dff4-901b-4569-bc60-34dad2345de7
+- !<ScriptComponent/2cd0dff4-901b-4569-bc60-34dad2345de7>
+  PrefabRemaps:
+    []
+  Name: RectangleButton
+  Enabled: true
+  ScriptAsset: !<reference> 173d7099-914c-4f24-ac1c-1b67a66ae138
+  ScriptInputsDefault:
+    _renderOrder: true
+    _size: true
+    _inactive: true
+    _playAudio: true
+    _style: true
+    _hasShadow: true
+    _shadowPositionOffset: true
+    _toggleable: true
+    _defaultToOn: true
+    addCallbacks: true
+    triggerUpCallbacks: true
+    triggerDownCallbacks: true
+    onValueChangeCallbacks: true
+    onFinishedCallbacks: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _renderOrder: 0
+      _size: !<Vec3> {x: 6.000000, y: 3.000000, z: 3.000000}
+      _inactive: false
+      _playAudio: false
+      _style: PrimaryNeutral
+      _hasShadow: false
+      _shadowPositionOffset: !<Vec3> {x: 0.050000, y: -0.050000, z: -0.010000}
+      _toggleable: false
+      _defaultToOn: false
+      addCallbacks: false
+      triggerUpCallbacks:
+        []
+      triggerDownCallbacks:
+        []
+      onValueChangeCallbacks:
+        []
+      onFinishedCallbacks:
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/cad8193a-6684-499e-a643-2495dd9bfdce>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 3.000000, y: 3.000000, z: 3.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ccd82d20-c51d-4d71-8002-44ae76eb2d3b
+- !<Image/ccd82d20-c51d-4d71-8002-44ae76eb2d3b>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 1
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1fa348a6-6a16-4230-946a-483cd7633475
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000

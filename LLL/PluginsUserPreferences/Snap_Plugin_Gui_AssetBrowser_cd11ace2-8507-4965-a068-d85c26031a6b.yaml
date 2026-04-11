@@ -1,13 +1,18 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 573
+    size: 583
     values:
       - Base.png
       - Echopark.hdr
+      - Image 2.mat
+      - Image 3.mat
+      - Image 4.mat
+      - Image 5.mat
       - Image.mat
       - Image.png
       - KnownButton.prefab
+      - LeftButton.prefab
       - Materials
       - Materials/Occluder.mat
       - Materials/occluder.ss_graph
@@ -15,7 +20,10 @@ CollapsedEntities:
       - Meshes/Head.mesh
       - Other Resources
       - Render Targets
+      - ReturnButton.prefab
+      - RightButton.prefab
       - Scripts/CloseButton.js
+      - Scripts/DefinitionPanel.js
       - Scripts/InteractableDefs.js
       - Scripts/PinchMenu.js
       - Scripts/Transcriber.js
@@ -572,8 +580,10 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Textures/test-image.jpg
       - SpectaclesUIKit.lspkg/package.native
       - SpectaclesUIKit.lspkg/package_dependencies.json
-      - UI Button.lsc
       - WordButton.prefab
+      - arrow-left.png
+      - arrow-right.png
       - flat.ss_graph
+      - return.png
       - simple_pbr.ss_graph
   options: 4

@@ -27,7 +27,6 @@
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
     buttonContainer: false
-    definitionPanel: false
     definitionText: false
     knownButtonPrefab: false
     labelledButtonPrefab: false
@@ -46,7 +45,6 @@
       knownButtonPrefab: !<reference.ObjectPrefab> 387cd149-9666-4777-8404-ebec5de0c089
       buttonContainer: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       wordListPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
-      definitionPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       definitionText: !<reference.Text> 00000000-0000-0000-0000-000000000000
       scrollWindowObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
   ScriptTypes:

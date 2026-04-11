@@ -1,5 +1,4 @@
 // @input SceneObject wordListPanel
-// @input SceneObject definitionPanel
 
 var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
 var attempts = 0;
@@ -10,13 +9,10 @@ function setupCloseButtons() {
 
     // Make sure both are enabled so Frame can initialize
     script.wordListPanel.enabled = true;
-    script.definitionPanel.enabled = true;
 
     var wordListFrame = script.wordListPanel.getComponent(Frame.getTypeName());
-    var definitionFrame = script.definitionPanel.getComponent(Frame.getTypeName());
 
-    if (!wordListFrame || !wordListFrame._buttonHandler ||
-        !definitionFrame || !definitionFrame._buttonHandler) {
+    if (!wordListFrame || !wordListFrame._buttonHandler) {
         if (attempts < maxAttempts) {
             var delay = script.createEvent("DelayedCallbackEvent");
             delay.bind(setupCloseButtons);
@@ -31,13 +27,8 @@ function setupCloseButtons() {
         script.wordListPanel.enabled = false;
     });
 
-    definitionFrame.closeButton.onTriggerUp(function() {
-        script.definitionPanel.enabled = false;
-    });
-
     // Hide both panels after wiring up
     script.wordListPanel.enabled = false;
-    script.definitionPanel.enabled = false;
     print("Close buttons wired up, panels hidden");
 }
 

@@ -1,0 +1,116 @@
+- !<AssetImportMetadata/8b5c60d5-5cf6-41a2-99f5-49edcf41fa6f>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 3151d8bf-464d-44de-9f23-1997ff579b8b
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 3151d8bf-464d-44de-9f23-1997ff579b8b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 3cc7e2b5-a38f-43fe-8cd9-99b75b1fd48f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/16558980-a627-48d1-4a5f-ae12b06a6acc>
+  PrefabRemaps:
+    []
+  Name: LeftArrow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.010000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 3.000000, y: 3.000000, z: 3.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f6504934-6186-4694-7840-d0542b2e54dd
+- !<ObjectPrefabAssetData/3cc7e2b5-a38f-43fe-8cd9-99b75b1fd48f>
+  Prototype: !<ObjectOwner/a4a21973-2bf6-4133-9e1c-cc4bc6540e14>
+    PackagePath: ""
+    objects:
+      - !<own> 70edc152-8e11-4f34-50f7-19f33a02b741
+- !<SceneObject/70edc152-8e11-4f34-50f7-19f33a02b741>
+  PrefabRemaps:
+    []
+  Name: RectangleButton
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 16558980-a627-48d1-4a5f-ae12b06a6acc
+  Components:
+    - !<own> 8f5ab33b-5e4d-4986-5bae-0fd7e1ab4953
+- !<ScriptComponent/8f5ab33b-5e4d-4986-5bae-0fd7e1ab4953>
+  PrefabRemaps:
+    []
+  Name: RectangleButton
+  Enabled: true
+  ScriptAsset: !<reference> 173d7099-914c-4f24-ac1c-1b67a66ae138
+  ScriptInputsDefault:
+    _renderOrder: true
+    _size: true
+    _inactive: true
+    _playAudio: true
+    _style: true
+    _hasShadow: true
+    _shadowPositionOffset: true
+    _toggleable: true
+    _defaultToOn: true
+    addCallbacks: true
+    triggerUpCallbacks: true
+    triggerDownCallbacks: true
+    onValueChangeCallbacks: true
+    onFinishedCallbacks: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _renderOrder: 0
+      _size: !<Vec3> {x: 6.000000, y: 3.000000, z: 3.000000}
+      _inactive: false
+      _playAudio: false
+      _style: PrimaryNeutral
+      _hasShadow: false
+      _shadowPositionOffset: !<Vec3> {x: 0.050000, y: -0.050000, z: -0.010000}
+      _toggleable: false
+      _defaultToOn: false
+      addCallbacks: false
+      triggerUpCallbacks:
+        []
+      triggerDownCallbacks:
+        []
+      onValueChangeCallbacks:
+        []
+      onFinishedCallbacks:
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<Image/f6504934-6186-4694-7840-d0542b2e54dd>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 1
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b5562b98-2414-4937-b459-5d56a21be1d1
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
