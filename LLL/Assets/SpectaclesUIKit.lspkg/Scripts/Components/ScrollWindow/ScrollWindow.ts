@@ -732,7 +732,7 @@ export class ScrollWindow extends BaseScriptComponent {
           // Bounded: use nearEdge-relative position
           initialPosition.y = this.topEdge + pageIndex * this.snapRegion.y
           initialPosition.y = MathUtils.clamp(initialPosition.y, this.topEdge, this.bottomEdge)
-          initialPosition.y = -12
+          initialPosition.y = 0
         } else {
           // Unbounded: use center-relative position
           initialPosition.y = pageIndex * this.snapRegion.y

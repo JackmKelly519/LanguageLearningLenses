@@ -1,8 +1,9 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 572
+    size: 573
     values:
+      - Base.png
       - Echopark.hdr
       - Image.mat
       - Image.png
@@ -21,7 +22,6 @@ CollapsedEntities:
       - Scripts/WordListManager.js
       - Scripts/config.js
       - SpectaclesInteractionKit.lspkg
-      - SpectaclesInteractionKit.lspkg/Assets
       - SpectaclesInteractionKit.lspkg/Assets/Audio
       - SpectaclesInteractionKit.lspkg/Assets/Audio/HoverAudioTrack.wav
       - SpectaclesInteractionKit.lspkg/Assets/Audio/TriggerEndAudioTrack.wav
@@ -80,11 +80,11 @@ CollapsedEntities:
       - SpectaclesInteractionKit.lspkg/Assets/Materials/SpritePreset.mat
       - SpectaclesInteractionKit.lspkg/Assets/Materials/TargetOutlineMaterial.mat
       - SpectaclesInteractionKit.lspkg/Assets/Materials/Text3DDefault.mat
-      - SpectaclesInteractionKit.lspkg/Assets/Meshes
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/BoxMesh.mesh
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/ButtonCapsuleMesh.mesh
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/ButtonSphereMesh.mesh
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/Check.mesh
+      - SpectaclesInteractionKit.lspkg/Assets/Meshes/ImageMaterial 2.mat
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/ImageMaterial.mat
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/LeftHandMeshFull.mesh
       - SpectaclesInteractionKit.lspkg/Assets/Meshes/LeftHandMeshIndexThumb.mesh
@@ -447,6 +447,7 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Audio/SliderProgressionAudioTrack.wav
       - SpectaclesUIKit.lspkg/Audio/TriggerEndAudioTrack.wav
       - SpectaclesUIKit.lspkg/Audio/TriggerStartAudioTrack.wav
+      - SpectaclesUIKit.lspkg/Materials
       - SpectaclesUIKit.lspkg/Materials/ConfirmationSlider.mat
       - SpectaclesUIKit.lspkg/Materials/ConfirmationSlider.ss_graph
       - SpectaclesUIKit.lspkg/Materials/DefaultCapsule.mat
@@ -470,7 +471,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Meshes/DefaultSphere.mesh
       - SpectaclesUIKit.lspkg/Meshes/StretchableCircle.mesh
       - SpectaclesUIKit.lspkg/Meshes/Unit Plane.mesh
-      - SpectaclesUIKit.lspkg/Prefabs
       - SpectaclesUIKit.lspkg/Prefabs/DropShadow.prefab
       - SpectaclesUIKit.lspkg/Prefabs/ExampleInterface.prefab
       - SpectaclesUIKit.lspkg/Prefabs/FrameButton.prefab
@@ -497,7 +497,6 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Components/GridLayout
       - SpectaclesUIKit.lspkg/Scripts/Components/GridLayout/GridLayout.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow.ts
-      - SpectaclesUIKit.lspkg/Scripts/Components/Slider
       - SpectaclesUIKit.lspkg/Scripts/Components/Slider/ConfirmationSlider.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/Slider/Slider.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/Switch
@@ -573,6 +572,8 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Textures/test-image.jpg
       - SpectaclesUIKit.lspkg/package.native
       - SpectaclesUIKit.lspkg/package_dependencies.json
+      - UI Button.lsc
       - WordButton.prefab
       - flat.ss_graph
+      - simple_pbr.ss_graph
   options: 4

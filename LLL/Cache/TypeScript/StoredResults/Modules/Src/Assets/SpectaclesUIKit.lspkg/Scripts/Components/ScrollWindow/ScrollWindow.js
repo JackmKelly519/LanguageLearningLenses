@@ -284,7 +284,7 @@ let ScrollWindow = (() => {
                             // Bounded: use nearEdge-relative position
                             initialPosition.y = this.topEdge + pageIndex * this.snapRegion.y;
                             initialPosition.y = MathUtils.clamp(initialPosition.y, this.topEdge, this.bottomEdge);
-                            initialPosition.y = -12;
+                            initialPosition.y = 0;
                         }
                         else {
                             // Unbounded: use center-relative position
@@ -886,7 +886,7 @@ let ScrollWindow = (() => {
                             // Bounded: use nearEdge-relative position
                             initialPosition.y = this.topEdge + pageIndex * this.snapRegion.y;
                             initialPosition.y = MathUtils.clamp(initialPosition.y, this.topEdge, this.bottomEdge);
-                            initialPosition.y = -12;
+                            initialPosition.y = 0;
                         }
                         else {
                             // Unbounded: use center-relative position
