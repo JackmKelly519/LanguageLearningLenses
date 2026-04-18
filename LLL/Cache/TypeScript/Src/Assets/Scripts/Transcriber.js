@@ -4,7 +4,7 @@
 const asrModule = require('LensStudio:AsrModule');
 const internetModule = require('LensStudio:InternetModule');
 
-var BACKEND_URL = "http://10.49.45.65:5001/analyze";
+var BACKEND_URL = "/analyze";
 
 // --- Sentence history ---
 var sentenceHistory = []; // max 3, each is { text, wordData, ordered }
@@ -58,7 +58,7 @@ function buildHighlightedLayer(fullText, wordData) {
         }
 
         unknownInLine.sort(function(a, b) { return a.pos - b.pos; });
-        highlightLine += "\u200b";
+        //highlightLine += "\u200b";
 
         for (var i = 0; i < unknownInLine.length; i++) {
             var entry = unknownInLine[i];
@@ -75,7 +75,7 @@ function buildHighlightedLayer(fullText, wordData) {
         for (var k = 0; k < remainingChars * 2; k++) {
             highlightLine += "\u2000";
         }
-        highlightLine += "\u200b";
+        //highlightLine += "\u200b";
         highlightLines.push(highlightLine);
     }
 

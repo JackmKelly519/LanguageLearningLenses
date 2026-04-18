@@ -1,15 +1,33 @@
 // @input SceneObject wordListPanel
 // @input SceneObject wordPanelButton
+// @input SceneObject cameraObject
 
-var Frame = require('SpectaclesUIKit.lspkg/Scripts/Components/Frame/Frame').Frame;
+
+var PANEL_OFFSET = new vec3(-25, 0, -75); 
+
+function positionPanelInFrontOfCamera() {
+    var cameraTransform = script.cameraObject.getTransform();
+    var cameraRotation = cameraTransform.getWorldRotation();
+
+    var rotatedOffset = cameraRotation.multiplyVec3(PANEL_OFFSET);
+    var targetPos = cameraTransform.getWorldPosition().add(rotatedOffset);
+
+    var panelTransform = script.wordListPanel.getTransform();
+    panelTransform.setWorldPosition(targetPos);
+    panelTransform.setWorldRotation(cameraRotation);
+}
 
 script.createEvent('OnStartEvent').bind(function() {
     var buttonComponent = script.wordPanelButton.getComponentByIndex("", 0);
     if (buttonComponent) {
         buttonComponent.onTriggerUpEvent.add(function() {
             print("WordPanelButton pinched");
-            script.wordListPanel.enabled = !script.wordListPanel.enabled;
-            if (script.wordListPanel.enabled && global.rebuildWordList) {
+            var isEnabled = !script.wordListPanel.enabled;
+            if (isEnabled) {
+                positionPanelInFrontOfCamera();
+            }
+            script.wordListPanel.enabled = isEnabled;
+            if (isEnabled && global.rebuildWordList) {
                 global.rebuildWordList();
             }
         });

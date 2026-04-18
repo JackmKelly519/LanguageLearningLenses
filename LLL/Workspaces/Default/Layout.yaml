@@ -23,7 +23,7 @@ dock:
               - persistentName: Snap.Plugin.Gui.SceneEditor
                 Uuid: a14d85d7-9a15-42a6-913e-3f24dea267c2
               - persistentName: Snap.Plugin.Gui.ScriptEditor
-                Uuid: b73a86d0-4ef4-4cb1-be73-ec5e599d45bf
+                Uuid: de7d910b-d518-4cdb-b269-09d6f5fcf002
             type: section
             current: 1
           - items:

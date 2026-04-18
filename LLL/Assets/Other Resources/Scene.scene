@@ -283,7 +283,7 @@
   ScriptInputs:
     "":
       _renderOrder: 0
-      _size: !<Vec3> {x: 8.000000, y: 3.000000, z: 3.000000}
+      _size: !<Vec3> {x: 10.000000, y: 4.000000, z: 3.000000}
       _inactive: false
       _playAudio: false
       _style: PrimaryNeutral
@@ -1099,7 +1099,7 @@
   ShowEditingPreview: true
   TouchHandler: !<reference> 00000000-0000-0000-0000-000000000000
   SizeToFit: false
-  FontSize: 50
+  FontSize: 55
   Font: !<reference> 00000000-0000-0000-0000-000000000000
   LayoutRect:
     left: -7.500000
@@ -3292,6 +3292,7 @@
     "":
       wordListPanel: !<reference.SceneObject> 85b241fa-d559-4dd9-961a-dfd439d61b28
       wordPanelButton: !<reference.SceneObject> b6ef2c64-8f2c-4e46-83bf-38174f50f67b
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
   ScriptTypes:
     "":
       {}
@@ -3713,13 +3714,12 @@
   ScriptAsset: !<reference> 2c4f8b84-5c9f-4976-9bb5-b19791ec56ae
   ScriptInputsDefault:
     labelledButtonPrefab: true
-    knownButtonPrefab: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
     "":
       labelledButtonPrefab: !<reference.ObjectPrefab> fdd38e46-b57b-4fec-bdfd-b66336ed669e
-      knownButtonPrefab: !<reference.ObjectPrefab> 387cd149-9666-4777-8404-ebec5de0c089
+      knownButtonPrefab: !<reference.ObjectPrefab> 42e54c8f-d6fa-472e-8d6f-86f159f33f3b
       buttonContainer: !<reference.SceneObject> 414ac47f-ca7e-4e0a-8d10-60998bfa7ce6
       wordListPanel: !<reference.SceneObject> 85b241fa-d559-4dd9-961a-dfd439d61b28
       scrollWindowObject: !<reference.SceneObject> 90d54d6a-b8f3-465b-a600-7d47352a10f0

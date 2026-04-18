@@ -1,14 +1,18 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 583
+    size: 592
     values:
       - Base.png
+      - CheckButton.prefab
       - Echopark.hdr
       - Image 2.mat
       - Image 3.mat
       - Image 4.mat
       - Image 5.mat
+      - Image 6.mat
+      - Image 7.mat
+      - Image 8.mat
       - Image.mat
       - Image.png
       - KnownButton.prefab
@@ -479,6 +483,7 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Meshes/DefaultSphere.mesh
       - SpectaclesUIKit.lspkg/Meshes/StretchableCircle.mesh
       - SpectaclesUIKit.lspkg/Meshes/Unit Plane.mesh
+      - SpectaclesUIKit.lspkg/Prefabs
       - SpectaclesUIKit.lspkg/Prefabs/DropShadow.prefab
       - SpectaclesUIKit.lspkg/Prefabs/ExampleInterface.prefab
       - SpectaclesUIKit.lspkg/Prefabs/FrameButton.prefab
@@ -504,7 +509,9 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Components/Frame/modules/SnappingHandler.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/GridLayout
       - SpectaclesUIKit.lspkg/Scripts/Components/GridLayout/GridLayout.ts
+      - SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow
       - SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow.ts
+      - SpectaclesUIKit.lspkg/Scripts/Components/Slider
       - SpectaclesUIKit.lspkg/Scripts/Components/Slider/ConfirmationSlider.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/Slider/Slider.ts
       - SpectaclesUIKit.lspkg/Scripts/Components/Switch
@@ -559,6 +566,7 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Scripts/Utility/SceneUtilities.ts
       - SpectaclesUIKit.lspkg/Scripts/Utility/UIKitAudioPlayer.ts
       - SpectaclesUIKit.lspkg/Scripts/Utility/UIKitUtilities.ts
+      - SpectaclesUIKit.lspkg/Scripts/Visuals
       - SpectaclesUIKit.lspkg/Scripts/Visuals/DropShadowVisual.ts
       - SpectaclesUIKit.lspkg/Scripts/Visuals/RoundedRectangle
       - SpectaclesUIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangle.ts
@@ -583,6 +591,7 @@ CollapsedEntities:
       - WordButton.prefab
       - arrow-left.png
       - arrow-right.png
+      - check.png
       - flat.ss_graph
       - return.png
       - simple_pbr.ss_graph

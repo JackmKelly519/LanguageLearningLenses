@@ -23,7 +23,7 @@
     - NODE_27_DROPLIST_ITEM 0
     - NODE_49_DROPLIST_ITEM 0
     - NODE_69_DROPLIST_ITEM 0
-  BlendMode: Multiply
+  BlendMode: PremultipliedAlphaAuto
   Properties:
     Port_Default_N204:
       typeIdx: 1
@@ -37,7 +37,7 @@
     baseTex:
       typeIdx: 9
       value:
-        id: ccb3a12c-230b-4801-ac5f-a79524f37a50
+        id: e6a50402-f77b-4279-84d8-90ae5d0a1334
         sampler:
           filteringMode: Trilinear
           wrapModeU: ClampToEdge

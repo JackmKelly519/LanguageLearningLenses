@@ -17,7 +17,7 @@ var rightButton = null;
 
 function initialize() {
     returnButton = script.returnButtonPrefab.instantiate(script.definitionPanel);
-    returnButton.getTransform().setLocalPosition(new vec3(-7, 10, 0));
+    returnButton.getTransform().setLocalPosition(new vec3(-11, 13, 0));
     var rb = returnButton.getComponentByIndex("", 0);
     if (rb) {
         rb.onTriggerUpEvent.add(function() {
@@ -76,6 +76,7 @@ function showDefinition(word, data) {
     }
 
     renderDefinition();
+    if (global.setCloseButtonVisible) global.setCloseButtonVisible(false);
     script.scrollBar.enabled = false;
     script.wordListPanel.enabled = false;
     script.definitionPanel.enabled = true;
@@ -85,6 +86,7 @@ function hideDefinition() {
     script.definitionPanel.enabled = false;
     script.wordListPanel.enabled = true;
     script.scrollBar.enabled = true;
+    if (global.setCloseButtonVisible) global.setCloseButtonVisible(true);
     if (global.rebuildWordList) {
         global.rebuildWordList();
     }

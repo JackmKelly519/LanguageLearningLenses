@@ -32,6 +32,13 @@ function setupCloseButtons() {
     print("Close buttons wired up, panels hidden");
 }
 
+global.setCloseButtonVisible = function(visible) {
+    var wordListFrame = script.wordListPanel.getComponent(Frame.getTypeName());
+    if (wordListFrame) {
+        wordListFrame.showCloseButton = visible;
+    }
+};
+
 script.createEvent('OnStartEvent').bind(function() {
     var delay = script.createEvent("DelayedCallbackEvent");
     delay.bind(setupCloseButtons);
