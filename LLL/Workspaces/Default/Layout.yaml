@@ -23,7 +23,7 @@ dock:
               - persistentName: Snap.Plugin.Gui.SceneEditor
                 Uuid: a14d85d7-9a15-42a6-913e-3f24dea267c2
               - persistentName: Snap.Plugin.Gui.ScriptEditor
-                Uuid: de7d910b-d518-4cdb-b269-09d6f5fcf002
+                Uuid: ecb4a30f-ca33-4f24-837a-56fe3e630d6e
             type: section
             current: 1
           - items:
@@ -48,8 +48,8 @@ dock:
         current: 0
     sizes:
       - 274
-      - 818
-      - 367
+      - 836
+      - 349
       - 444
     type: splitter
     orientation: horizontal

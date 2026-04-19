@@ -1,12 +1,15 @@
-from flask import Flask, request, jsonify
-from google import genai
-import sqlite3
-import json
+import os
 import re
+import sys
+import json
+import queue
 import thulac
 import opencc
+import sqlite3
+import subprocess
+from google import genai
 from dotenv import load_dotenv
-import os
+from flask import Flask, request, jsonify
 
 load_dotenv()
 
@@ -18,6 +21,7 @@ client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 KNOWN_THRESHOLD = 5
 thu = thulac.thulac(seg_only=True)
 converter = opencc.OpenCC('t2s')
+latest_results = queue.Queue()
 
 # --------DataBase--------------------------------------
 
@@ -185,6 +189,47 @@ def get_vocabulary():
             rows = conn.execute("SELECT * FROM words").fetchall()
     return jsonify({"words": [dict(r) for r in rows]})
 
+# ---------V2-Functions------------------------------------
+
+@app.route("/latest", methods=["GET"])
+def get_latest():
+    try:
+        result = latest_results.get_nowait()
+        return jsonify({"result": result})
+    except queue.Empty:
+        return jsonify({"result": None})
+
+@app.route("/analyze_internal", methods=["POST"])
+def analyze_internal():
+    result = analyze()
+    latest_results.put(result.get_json())
+    return result
+
+@app.route("/analyze_user", methods=["POST"])
+def analyze_user():
+    # Just update exposure counts for user's own speech, no Gemini classification
+    data = request.get_json()
+    text = data.get("text", "").strip()
+    if not text:
+        return jsonify({"ok": True})
+    
+    text = re.sub(r'[^\u4e00-\u9fff]', ' ', text)
+    text = converter.convert(text)
+    
+    with get_db() as conn:
+        words = [w for w in segment_chinese(text, conn) if w.strip()]
+        for word in set(words):
+            row = conn.execute("SELECT * FROM words WHERE word = ?", (word,)).fetchone()
+            if row:
+                new_known = True if row["times_seen"] + 1 >= KNOWN_THRESHOLD else bool(row["known"])
+                conn.execute(
+                    "UPDATE words SET times_seen = times_seen + 1, known = ? WHERE word = ?",
+                    (new_known, word)
+                )
+        conn.commit()
+    
+    return jsonify({"ok": True})
+
 # ---------Helper------------------------------------------
 
 def segment_chinese(text, conn):
@@ -218,7 +263,12 @@ def segment_chinese(text, conn):
 
 #------------------------------------------------------------
 
+def start_stt_stream():
+    subprocess.Popen([sys.executable, "stt_stream.py"])
+    print("STT stream started")
+
 if __name__ == "__main__":
+    start_stt_stream()     # remove if V2 doesn't work
     print("Backend running on port 5001")
     app.run(host=os.getenv("IP_ADDRESS"), port=5001)
 

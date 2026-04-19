@@ -2,7 +2,7 @@
   PackagePath: ""
   objects:
     - !<own> 3ce71757-bd77-463c-9f30-a47b3008cf36
-    - !<own> ad2f5d5a-a1ff-45dd-aa29-70b18e10dfa0
+    - !<own> c2453294-2ce2-4050-bc54-527babdcad37
     - !<own> 00000000-0000-0065-0000-000000000064
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> 85b241fa-d559-4dd9-961a-dfd439d61b28
@@ -2908,21 +2908,6 @@
     - !<own> 10568179-3897-4527-83b6-b6018cff9f28
   Components:
     []
-- !<SceneObject/ad2f5d5a-a1ff-45dd-aa29-70b18e10dfa0>
-  PrefabRemaps:
-    []
-  Name: Transcriber
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> b9ebbc3b-b00f-4b88-9c4b-890d32ef9160
 - !<SceneObject/adc75353-1cbe-476e-a85f-d1f14ed9eeed>
   PrefabRemaps:
     []
@@ -3216,23 +3201,6 @@
     - !<own> ed7074f4-802d-4336-9588-237c5c48f33e
   Components:
     []
-- !<ScriptComponent/b9ebbc3b-b00f-4b88-9c4b-890d32ef9160>
-  PrefabRemaps:
-    []
-  Name: Transcriber
-  Enabled: true
-  ScriptAsset: !<reference> 367eae37-bba6-42cf-8e0a-7410e9b0cdd2
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      baseTextComponent: !<reference.Text> 9e31297b-2220-45f7-a131-14a32260c9d3
-      highlightTextComponent: !<reference.Text> f381dd45-bca0-4ecc-963c-d9a94a8ff68c
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/bbf4d795-d1e7-4b29-8064-8c50fa833a33>
   PrefabRemaps:
     []
@@ -3296,6 +3264,21 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/c2453294-2ce2-4050-bc54-527babdcad37>
+  PrefabRemaps:
+    []
+  Name: Transcriber_V2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> da3a12cd-6163-4c9e-be37-d863f907a286
 - !<SceneObject/c2a3f250-ea25-4d54-a533-abe839f9bceb>
   PrefabRemaps:
     []
@@ -3691,6 +3674,23 @@
     - !<own> 1036d690-6737-4314-a693-b98c84acb3d3
   Components:
     []
+- !<ScriptComponent/da3a12cd-6163-4c9e-be37-d863f907a286>
+  PrefabRemaps:
+    []
+  Name: Transcriber_V2
+  Enabled: true
+  ScriptAsset: !<reference> 60a15c4d-186d-490d-a9fd-eb5c443d4dc8
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      baseTextComponent: !<reference.Text> 9e31297b-2220-45f7-a131-14a32260c9d3
+      highlightTextComponent: !<reference.Text> f381dd45-bca0-4ecc-963c-d9a94a8ff68c
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/dc057694-04b7-4fd1-baaa-44b40d272fc9>
   PrefabRemaps:
     []
@@ -4030,7 +4030,7 @@
     Enabled: false
     Fill: !<TextFill>
       Mode: Solid
-      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Color: {x: 1.000000, y: 0.000000, z: 0.000000, w: 1.000000}
       Texture: !<reference> 00000000-0000-0000-0000-000000000000
       ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
       TileCount: 5.000000

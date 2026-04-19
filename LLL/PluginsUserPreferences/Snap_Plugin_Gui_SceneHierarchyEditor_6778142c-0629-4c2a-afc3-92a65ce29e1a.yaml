@@ -1,9 +1,11 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 1
+    size: 3
     values:
+      - 0005641c-028d-459a-0000-000000014b4d
       - 5aa0f98b-e799-448c-a2dc-cae5d04fa2a4
+      - c2453294-2ce2-4050-bc54-527babdcad37
   options: 4
 PinnedEntities:
   type: uuids

@@ -7,7 +7,7 @@
 var internetModule = require('LensStudio:InternetModule');
 var ScrollWindow = require('SpectaclesUIKit.lspkg/Scripts/Components/ScrollWindow/ScrollWindow').ScrollWindow;
 
-var BACKEND_URL = "";
+var BACKEND_URL = global.CONFIG.BACKEND_URL + ":5001";
 
 var spawnedButtons = [];
 var currentWordData = {};

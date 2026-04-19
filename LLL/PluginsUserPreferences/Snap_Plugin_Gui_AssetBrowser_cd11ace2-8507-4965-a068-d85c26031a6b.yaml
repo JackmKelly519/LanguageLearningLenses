@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 592
+    size: 594
     values:
       - Base.png
       - CheckButton.prefab
@@ -15,6 +15,7 @@ CollapsedEntities:
       - Image 8.mat
       - Image.mat
       - Image.png
+      - Internet Module.internetModule
       - KnownButton.prefab
       - LeftButton.prefab
       - Materials
@@ -31,6 +32,7 @@ CollapsedEntities:
       - Scripts/InteractableDefs.js
       - Scripts/PinchMenu.js
       - Scripts/Transcriber.js
+      - Scripts/Transcriber_V2.js
       - Scripts/WordListManager.js
       - Scripts/config.js
       - SpectaclesInteractionKit.lspkg

@@ -4,7 +4,7 @@
 const asrModule = require('LensStudio:AsrModule');
 const internetModule = require('LensStudio:InternetModule');
 
-var BACKEND_URL = "/analyze";
+var BACKEND_URL = global.CONFIG.BACKEND_URL + ":5001/analyze";
 
 // --- Sentence history ---
 var sentenceHistory = []; // max 3, each is { text, wordData, ordered }
