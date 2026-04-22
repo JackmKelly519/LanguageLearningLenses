@@ -121,6 +121,7 @@ def stt_stream():
                     current_words = []
 
                     for word_info in new_words:
+                        word_info.speaker_tag = TARGET_SPEAKER # hardcode for now
                         speaker = word_info.speaker_tag
                         if speaker != current_speaker:
                             if current_words:

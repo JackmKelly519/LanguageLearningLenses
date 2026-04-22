@@ -3,7 +3,7 @@
 // @input SceneObject cameraObject
 
 
-var PANEL_OFFSET = new vec3(-25, 0, -75); 
+var PANEL_OFFSET = new vec3(-12.5, 0, -110); 
 
 function positionPanelInFrontOfCamera() {
     var cameraTransform = script.cameraObject.getTransform();

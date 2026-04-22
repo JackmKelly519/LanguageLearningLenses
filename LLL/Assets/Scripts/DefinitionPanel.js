@@ -17,7 +17,7 @@ var rightButton = null;
 
 function initialize() {
     returnButton = script.returnButtonPrefab.instantiate(script.definitionPanel);
-    returnButton.getTransform().setLocalPosition(new vec3(-11, 13, 0));
+    returnButton.getTransform().setLocalPosition(new vec3(-11, 13, 1));
     var rb = returnButton.getComponentByIndex("", 0);
     if (rb) {
         rb.onTriggerUpEvent.add(function() {
@@ -26,7 +26,7 @@ function initialize() {
     }
 
     leftButton = script.leftButtonPrefab.instantiate(script.definitionPanel);
-    leftButton.getTransform().setLocalPosition(new vec3(-7, -10, 0));
+    leftButton.getTransform().setLocalPosition(new vec3(-7, -11, 1));
     var lb = leftButton.getComponentByIndex("", 0);
     if (lb) {
         lb.onTriggerUpEvent.add(function() {
@@ -35,7 +35,7 @@ function initialize() {
     }
 
     rightButton = script.rightButtonPrefab.instantiate(script.definitionPanel);
-    rightButton.getTransform().setLocalPosition(new vec3(7, -10, 0));
+    rightButton.getTransform().setLocalPosition(new vec3(7, -11, 1));
     var rrb = rightButton.getComponentByIndex("", 0);
     if (rrb) {
         rrb.onTriggerUpEvent.add(function() {
