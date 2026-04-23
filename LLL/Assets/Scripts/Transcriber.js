@@ -14,9 +14,7 @@ function buildCaptionLayers() {
     // Build base text: newest on top
     var lines = [];
     for (var i = 0; i < sentenceHistory.length; i++) {
-        if (sentenceHistory[i].text && sentenceHistory[i].text.trim() !== "") {
-            lines.push(sentenceHistory[i].text);
-        }
+        lines.push(sentenceHistory[i].text);
     }
     var fullText = lines.join("\n");
     script.baseTextComponent.text = fullText;
@@ -60,7 +58,7 @@ function buildHighlightedLayer(fullText, wordData) {
         }
 
         unknownInLine.sort(function(a, b) { return a.pos - b.pos; });
-        highlightLine += "\u200b";
+        //highlightLine += "\u200b";
 
         for (var i = 0; i < unknownInLine.length; i++) {
             var entry = unknownInLine[i];
@@ -77,7 +75,7 @@ function buildHighlightedLayer(fullText, wordData) {
         for (var k = 0; k < remainingChars * 2; k++) {
             highlightLine += "\u2000";
         }
-        highlightLine += "\u200b";
+        //highlightLine += "\u200b";
         highlightLines.push(highlightLine);
     }
 
@@ -102,11 +100,6 @@ function analyzeText(text) {
                 var data = JSON.parse(rawText);                
                 var fullText = data.ordered.join("");
                 
-                if (!fullText || fullText.trim() === "") {
-                    print("Empty fullText, skipping");
-                    return;
-                }
-
                 sentenceHistory.unshift({
                     text: fullText,
                     wordData: data.words,
@@ -120,8 +113,9 @@ function analyzeText(text) {
                 buildCaptionLayers();                
                 if (global.updateWordList) {
                     global.updateWordList(data.words);
+                    print("step 6: word list updated");
                 } else {
-                    print("UpdateWordList not found");
+                    print("step 6: updateWordList not found");
                 }
             } catch(e) {
                 print("Parse error: " + e);
